@@ -4,3 +4,7 @@
   <source media="(max-width: 730px)" srcset="./assets/about-mobile.svg">
   <img src="./assets/about.svg" width="100%" alt="About gaaldren. Software developer building websites, desktop tools and 1C automation. Exploring AI-assisted development and network infrastructure. Learn by building.">
 </picture>
+
+### Tech & Tools
+
+<img src="./assets/stack.svg" width="100%" alt="1C:Enterprise, C#, TypeScript, React, Next.js, Node.js, PostgreSQL, Three.js, Docker and Codex">
