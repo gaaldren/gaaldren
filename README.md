@@ -5,6 +5,8 @@
   <img src="./assets/about.svg" width="100%" alt="About gaaldren. Software developer building websites, desktop tools and 1C automation. Exploring AI-assisted development and network infrastructure. Learn by building.">
 </picture>
 
-### Tech & Tools
+<h4 align="center"><samp>Tech &amp; Tools</samp></h4>
 
-<img src="./assets/stack.svg" width="100%" alt="1C:Enterprise, C#, TypeScript, React, Next.js, Node.js, PostgreSQL, Three.js, Docker and Codex">
+<p align="center">
+  <img src="./assets/tech-tools.svg" width="616" alt="1C:Enterprise, C#, TypeScript, React, Next.js, Node.js, PostgreSQL, Three.js, Docker and Codex">
+</p>
