@@ -10,3 +10,9 @@
 <p align="center">
   <img src="./assets/tech-tools.svg" width="616" alt="1C:Enterprise, C#, TypeScript, React, Next.js, Node.js, PostgreSQL, Three.js, Docker and Codex">
 </p>
+
+<h4 align="center"><samp>Activity · Last 28 Days</samp></h4>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/gaaldren/gaaldren/activity/snake.svg" width="616" alt="A golden snake collecting one light per GitHub contribution over the last 28 days.">
+</p>
